@@ -1,0 +1,8 @@
+{
+  "name": "citygate-previews",
+  "private": true,
+  "type": "module",
+  "description": "Preview pictures of the worlds connected to Citygate.",
+  "scripts": {"capture": "node capture.mjs --out site"},
+  "dependencies": {"playwright": "1.66.1", "sharp": "0.35.6"}
+}
