@@ -1,6 +1,8 @@
 name: Capture previews
 
-# Every hour: pictures for new worlds, and fresh ones for pictures older than a week.
+# Always on: each run refreshes what is due (new worlds, changed addresses, pictures older than a week), then
+# watches for newly connected worlds and publishes a picture about a minute after one connects. When it has
+# published, or after 45 minutes, it starts the next run. The hourly schedule restarts the chain if it ever stops.
 on:
   schedule:
     - cron: '23 * * * *'
@@ -14,6 +16,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: write
 
 concurrency:
   group: previews
@@ -22,7 +25,7 @@ concurrency:
 jobs:
   capture:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 60
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -38,10 +41,17 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Browser cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ hashFiles('package-lock.json') }}
       - run: npx playwright install --with-deps chromium
       - name: Capture
-        run: node capture.mjs --out site --max 40 ${{ inputs.world && format('--world {0}', inputs.world) || '' }}
+        id: capture
+        run: node capture.mjs --out site --max 40 ${{ inputs.world && format('--world {0}', inputs.world) || '--watch 45' }}
       - name: Keep the pictures
+        if: steps.capture.outputs.changed == 'true'
         working-directory: site
         run: |
           git config user.name "citygate-previews"
@@ -50,9 +60,17 @@ jobs:
           git add -A
           git commit -qm "Previews $(date -u +%FT%TZ)"
           git push -qf origin next:pictures
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - if: steps.capture.outputs.changed == 'true'
+        uses: actions/configure-pages@v5
+      - if: steps.capture.outputs.changed == 'true'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: site
       - id: deploy
+        if: steps.capture.outputs.changed == 'true'
         uses: actions/deploy-pages@v4
+      - name: Keep watching
+        if: success() && !inputs.world
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run capture.yml -R ${{ github.repository }}
