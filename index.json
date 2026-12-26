@@ -1,0 +1,77 @@
+{
+ "worlds": {
+  "blockhold": {
+   "v": "my4c2084",
+   "at": "2026-12-26T11:25:23.236Z",
+   "url": "https://polite-wave-0d2d15203-voxel.westeurope.5.azurestaticapps.net/",
+   "source": "capture"
+  },
+  "cloudreach": {
+   "v": "my4c2f26",
+   "at": "2026-12-26T11:25:42.462Z",
+   "url": "https://zealous-water-0547caf03-heaven.westeurope.6.azurestaticapps.net/",
+   "source": "capture"
+  },
+  "ember-deep": {
+   "v": "my4c2raq",
+   "at": "2026-12-26T11:25:58.322Z",
+   "url": "https://polite-wave-0d2d15203-hell.westeurope.5.azurestaticapps.net/",
+   "source": "capture"
+  },
+  "toon-valley": {
+   "v": "my4c32q0",
+   "at": "2026-12-26T11:26:13.128Z",
+   "url": "https://polite-wave-0d2d15203.5.azurestaticapps.net/",
+   "source": "capture"
+  },
+  "snow-mountain": {
+   "v": "mxv34czm",
+   "at": "2026-12-20T00:05:20.962Z",
+   "url": "https://purple-beach-0d74f0203.3.azurestaticapps.net/",
+   "source": "capture"
+  },
+  "adlischwiil-game-night": {
+   "v": "mxvzbp3k",
+   "at": "2026-12-20T15:06:50.960Z",
+   "url": "https://ad.signumspace.net/",
+   "source": "capture"
+  },
+  "riftline": {
+   "v": "mxxqc3eo",
+   "at": "2026-12-21T20:30:45.312Z",
+   "url": "https://yellow-stone-0fec77903.5.azurestaticapps.net/",
+   "source": "capture"
+  },
+  "nadir-skies": {
+   "v": "mxyg2bsc",
+   "at": "2026-12-22T08:30:59.628Z",
+   "url": "https://zealous-water-0547caf03.6.azurestaticapps.net/nadir/",
+   "source": "capture"
+  },
+  "tychy": {
+   "v": "mxz6a0o9",
+   "at": "2026-12-22T20:44:48.489Z",
+   "url": "https://yellow-pond-08e7f5603.5.azurestaticapps.net/",
+   "source": "capture"
+  },
+  "forest": {
+   "v": "mxz74b2x",
+   "at": "2026-12-22T21:08:21.657Z",
+   "url": "https://forest-new-world.pages.dev/",
+   "source": "capture"
+  },
+  "polkowice": {
+   "v": "my3m9op7",
+   "at": "2026-12-25T23:23:31.531Z",
+   "url": "https://polkowice.digital/city",
+   "source": "capture"
+  },
+  "adliswil": {
+   "v": "my45fi5z",
+   "at": "2026-12-26T08:19:55.703Z",
+   "url": "https://adliswil.rogatty.ch/",
+   "source": "capture"
+  }
+ },
+ "updated": "2026-12-26T11:26:13.691Z"
+}
