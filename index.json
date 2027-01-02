@@ -1,0 +1,83 @@
+{
+ "worlds": {
+  "blockhold": {
+   "v": "myecayds",
+   "at": "2027-01-02T11:30:02.512Z",
+   "url": "https://polite-wave-0d2d15203-voxel.westeurope.5.azurestaticapps.net/",
+   "source": "capture"
+  },
+  "cloudreach": {
+   "v": "mybm11v4",
+   "at": "2026-12-31T13:38:58.096Z",
+   "url": "https://zealous-water-0547caf03-heaven.westeurope.6.azurestaticapps.net/",
+   "source": "capture"
+  },
+  "ember-deep": {
+   "v": "mybm6w2x",
+   "at": "2026-12-31T13:43:30.537Z",
+   "url": "https://polite-wave-0d2d15203-hell.westeurope.5.azurestaticapps.net/",
+   "source": "capture"
+  },
+  "toon-valley": {
+   "v": "myecbers",
+   "at": "2027-01-02T11:30:23.752Z",
+   "url": "https://polite-wave-0d2d15203.5.azurestaticapps.net/",
+   "source": "capture"
+  },
+  "snow-mountain": {
+   "v": "my53xy2j",
+   "at": "2026-12-27T00:26:03.067Z",
+   "url": "https://purple-beach-0d74f0203.3.azurestaticapps.net/",
+   "source": "capture"
+  },
+  "adlischwiil-game-night": {
+   "v": "my60q9uf",
+   "at": "2026-12-27T15:43:52.407Z",
+   "url": "https://ad.signumspace.net/",
+   "source": "capture"
+  },
+  "riftline": {
+   "v": "my7r2y57",
+   "at": "2026-12-28T20:49:19.963Z",
+   "url": "https://yellow-stone-0fec77903.5.azurestaticapps.net/",
+   "source": "capture"
+  },
+  "nadir-skies": {
+   "v": "my8gep22",
+   "at": "2026-12-29T08:38:18.458Z",
+   "url": "https://zealous-water-0547caf03.6.azurestaticapps.net/nadir/",
+   "source": "capture"
+  },
+  "tychy": {
+   "v": "myabkanz",
+   "at": "2026-12-30T15:58:14.015Z",
+   "url": "https://tychy.rogatty.ch/",
+   "source": "capture"
+  },
+  "forest": {
+   "v": "my98cis6",
+   "at": "2026-12-29T21:40:26.262Z",
+   "url": "https://forest-new-world.pages.dev/",
+   "source": "capture"
+  },
+  "polkowice": {
+   "v": "mydnri2p",
+   "at": "2027-01-02T00:03:04.129Z",
+   "url": "https://polkowice.digital/city",
+   "source": "capture"
+  },
+  "adliswil": {
+   "v": "mye5qbcd",
+   "at": "2027-01-02T08:26:01.837Z",
+   "url": "https://adliswil.rogatty.ch/",
+   "source": "capture"
+  },
+  "bydgoszcz": {
+   "v": "myaemgyu",
+   "at": "2026-12-30T17:23:54.342Z",
+   "url": "https://bydgoszcz.rogatty.ch/",
+   "source": "capture"
+  }
+ },
+ "updated": "2027-01-02T11:30:24.688Z"
+}
